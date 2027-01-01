@@ -21,10 +21,10 @@ Where Connecticut families need pregnancy and birth support most, across all 169
 <a href="https://lokesh-salapadi.github.io/moondale-maternal-care-map/"><img src="https://lokesh-salapadi.github.io/moondale-maternal-care-map/preview.png" alt="Connecticut town map of births to lower-income families" width="640"></a>
 
 ### [Medicare Hospital Readmissions](https://lokesh-salapadi.github.io/medicare-readmissions/)
-How Connecticut hospitals compare with the U.S. on patients who return within 30 days.
+Connecticut hospitals trail the U.S. on patients who return within 30 days, and pneumonia is the biggest gap. Uses the newest Medicare data, July 2023 to June 2025.
 [Live page](https://lokesh-salapadi.github.io/medicare-readmissions/) | [Code](https://github.com/lokesh-salapadi/medicare-readmissions)
 
-<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png?v=3" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
+<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png?v=9" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
 
 ## Skills
 
