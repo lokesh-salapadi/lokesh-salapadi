@@ -12,7 +12,7 @@ All three use real public data. Each has a live page, the SQL behind it and a sc
 Why insurers denied 84 million claims in 2025, and what a billing team can check before a claim goes out. Includes a lookup tool for 134 insurers.
 [Live page](https://lokesh-salapadi.github.io/claim-denials-playbook/) | [Code](https://github.com/lokesh-salapadi/claim-denials-playbook)
 
-<a href="https://lokesh-salapadi.github.io/claim-denials-playbook/"><img src="https://lokesh-salapadi.github.io/claim-denials-playbook/preview.png" alt="Claim denials dashboard: more than a third of denial reasons can be checked before billing" width="640"></a>
+<a href="https://lokesh-salapadi.github.io/claim-denials-playbook/"><img src="https://lokesh-salapadi.github.io/claim-denials-playbook/preview.png?v=2" alt="Claim denials dashboard: more than a third of denial reasons can be checked before billing" width="640"></a>
 
 ### [Connecticut Maternal Care Map](https://lokesh-salapadi.github.io/moondale-maternal-care-map/)
 Where Connecticut families need pregnancy and birth support most, across all 169 towns. Made for [Moondale Health](https://moondalehealth.com), the doula and community health company I founded.
@@ -24,7 +24,7 @@ Where Connecticut families need pregnancy and birth support most, across all 169
 How Connecticut hospitals compare with the U.S. on patients who return within 30 days.
 [Live page](https://lokesh-salapadi.github.io/medicare-readmissions/) | [Code](https://github.com/lokesh-salapadi/medicare-readmissions)
 
-<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
+<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png?v=2" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
 
 ## Skills
 
