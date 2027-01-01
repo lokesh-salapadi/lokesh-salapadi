@@ -24,7 +24,7 @@ Where Connecticut families need pregnancy and birth support most, across all 169
 How Connecticut hospitals compare with the U.S. on patients who return within 30 days.
 [Live page](https://lokesh-salapadi.github.io/medicare-readmissions/) | [Code](https://github.com/lokesh-salapadi/medicare-readmissions)
 
-<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png?v=2" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
+<a href="https://lokesh-salapadi.github.io/medicare-readmissions/"><img src="https://lokesh-salapadi.github.io/medicare-readmissions/preview.png?v=3" alt="Medicare readmissions dashboard for Connecticut hospitals" width="640"></a>
 
 ## Skills
 
